@@ -1,30 +1,40 @@
-# Preziosa Accessories Store ✨
 
-A fully independent full-stack e-commerce web application for a luxury jewelry and accessories store, designed and developed entirely from scratch as a self-learning personal project.
+# Preziosa Accessories Store
 
-This project reflects my ability to independently learn new technologies, design complete systems, and build real-world applications end-to-end.
+## Overview
 
-## About the Project
-Preziosa is a modern online jewelry store that delivers an elegant shopping experience through clean UI design, product browsing, customer interaction features, and full frontend-backend integration.
+A full-stack e-commerce application for jewelry and 
+accessories, independently designed and developed 
+as a personal project.
 
-Unlike a team project, this application was built entirely by me — from the initial idea and branding to implementation and deployment.
+## Features
 
-## My Responsibilities
-- Designed the full UI/UX and visual identity
-- Built the complete frontend application
-- Developed backend logic and APIs
-- Designed and integrated the database
-- Implemented product browsing and category navigation
-- Built favorites / wishlist functionality
-- Added customer reviews and contact form features
-- Implemented authentication functionality
-- Structured the full application architecture
+- Product browsing and category navigation
+- User authentication
+- Wishlist and favorites
+- Customer reviews
+- Contact form
+- Responsive user interface
 
 ## Tech Stack
-**Frontend:** React.js, JavaScript, HTML, CSS  
-**Backend:** Node.js, Express.js  
-**Database:** MongoDB
 
+- Frontend: React, JavaScript, HTML, CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB
 
+## My Contributions
 
-Built independently by **Nuwar Dabbah**
+- Designed the UI/UX and visual identity.
+- Developed the frontend and backend.
+- Designed and integrated the database.
+- Implemented application features and REST APIs.
+- Designed the overall software architecture.
+
+## Project Type
+
+Independent personal project focused on full-stack
+development and software architecture.
+
+## Author
+
+Nuwar Dabbah
